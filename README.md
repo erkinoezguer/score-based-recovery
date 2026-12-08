@@ -37,4 +37,11 @@ Selected visual outputs are retained from the original run for illustration. The
 
 ## References
 
-Add citations and attribution for any externally adapted model architecture, training routines or sampling code before publication.
+Masoud Nickparvar. Brain Tumor MRI Dataset. https://www.kaggle.com/datasets/masoudnickparvar/
+brain-tumor-mri-dataset. Accessed: April 10, 2025. 2022.
+
+Yang Song. Generative Modeling by Estimating Gradients of the Data Distribution. https://yang-song.net/
+blog/2021/score/. Accessed: 2025-04-10. Feb. 2021.
+
+M. Arvinte and J. I. Tamir. “MIMO channel estimation using score-based generative models”. In: IEEE
+Transactions on Wireless Communications 22.6 (June 2023), pp. 3698–3713
